@@ -206,6 +206,41 @@ window.GaneshSiteData = {
       year: "past",
       category: "memories",
       desc: "Cherished memories from prior celebrations and joyful community events."
+    },
+    {
+      src: "prevganeshes/WhatsApp Image 2026-08-31 at 7.18.37 PM.jpeg",
+      title: "Past Celebration Moments",
+      year: "past",
+      category: "memories",
+      desc: "A memorable glimpse of devotion and community spirit from recent celebrations."
+    },
+    {
+      src: "prevganeshes/WhatsApp Image 2026-08-31 at 7.25.43 PM.jpeg",
+      title: "Festival Togetherness",
+      year: "past",
+      category: "memories",
+      desc: "Shared joy, sacred blessings, and togetherness from the previous Ganesh celebrations."
+    },
+    {
+      src: "prevganeshes/WhatsApp Image 2026-08-31 at 7.27.36 PM.jpeg",
+      title: "Community Darshan",
+      year: "past",
+      category: "memories",
+      desc: "A beautiful memory of family, faith, and festive participation."
+    },
+    {
+      src: "prevganeshes/WhatsApp Image 2026-08-31 at 7.31.47 PM.jpeg",
+      title: "Devotional Celebration",
+      year: "past",
+      category: "memories",
+      desc: "An emotional and uplifting moment from our previous Ganesh festival gatherings."
+    },
+    {
+      src: "prevganeshes/WhatsApp Image 2026-08-31 at 7.40.28 PM.jpeg",
+      title: "Ganesh Blessings",
+      year: "past",
+      category: "memories",
+      desc: "A treasured snapshot of blessings, celebration, and joyful participation."
     }
   ],
 
